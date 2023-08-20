@@ -15,4 +15,3 @@
 [HarmonyPHP - Variables](https://)  
 [HarmonyPHP - Tables/Array](https://)
 
-<img src="https://github.com/woroxdev/php-docs/blob/main/zend-badge.svg" alt="Zend - PHPV">
