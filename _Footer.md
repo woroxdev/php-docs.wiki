@@ -1,1 +1,1 @@
-![Zend - PHPV](https://github.com/woroxdev/php-docs/blob/main/zend-badge.svg)
+<img src="https://github.com/woroxdev/php-docs/blob/main/zend-badge.svg" alt="Zend - PHPV">
