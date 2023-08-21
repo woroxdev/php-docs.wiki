@@ -13,7 +13,7 @@
 
 ### Types of Functions
 
-*In PHP, there are necessarily 9 functions, all useful for object-oriented programming.*
+*In PHP, there are necessarily 8 functions, all useful for object-oriented programming.*
 
 ```Exemple : ```
 ```php
@@ -24,7 +24,41 @@ return $message;
 ```
 ```In this example we declare that the function will return a string, the function gets the $message argument & returns it.```
 
-```List : ```
+```Elements : ```
 
-&minus `void`  
-`int`
+<br>
+
+> -    ```void``` 
+```php
+function harmony() : void {}
+```
+
+> -    ```int```
+```php
+function harmony() : int {}
+```
+> -    ```string```
+```php
+function harmony() : string {}
+```
+> -    ```float```
+```php
+function harmony() : float {}
+```
+> -    ```bool```
+
+```php
+function harmony() : bool {}
+```
+> -    ```object```
+```php
+function harmony() : object{}
+```  
+> -    ```array```
+```php
+function harmony() : array {}
+```
+> -    ```self```
+```php
+function harmony() : self {}
+```
